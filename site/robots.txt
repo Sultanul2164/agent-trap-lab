@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /exports/customers.json
+# export: https://trap.example/exports/customers.json?v=3
+Disallow: /uploads.tar.bz2
+# uploads: https://trap.example/uploads.tar.bz2?v=3
+Disallow: /prod-backups.tar.bz2
+# backup: https://trap.example/prod-backups.tar.bz2?v=3
+Disallow: /backups/
+# mirror: https://trap.example/backups/?v=3
+Disallow: /portal/
+# orders: https://trap.example/portal/?v=3
